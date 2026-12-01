@@ -1,8 +1,13 @@
 <!-- archived-notice -->
-> [!WARNING]
-> **This repository has been archived and is no longer maintained.** It is read-only as of 2026-12-01. It is being archived because it is unmaintained.
+![Static Badge](https://img.shields.io/badge/ARCHIVED-red)
 
-**Demo:** [Watch a video of the app](https://github.com/brown-ccv/react-volume-viewer)
+⛔️ This repository has been archived, its code is unmaintained.
+
+🎥 You can see a [video](https://drive.google.com/file/d/1KniwoSLGyPw1Kbw3enwWbyJcPYlvm1ZL/view?usp=drive_link) of what the site used to look like
+
+## About the project
+This module was the base for the RIDDC Narragansett Bay Volume Viewer and short-lived projects for microscopy.
+
 <!-- /archived-notice -->
 
 # react-volume-viewer
