@@ -1,3 +1,10 @@
+<!-- archived-notice -->
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.** It is read-only as of 2026-12-01. It is being archived because it is unmaintained.
+
+**Demo:** [Watch a video of the app](https://github.com/brown-ccv/react-volume-viewer)
+<!-- /archived-notice -->
+
 # react-volume-viewer
 
 > Aframe container with custom controls for use in react applications
